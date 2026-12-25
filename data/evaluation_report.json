@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "questions": 10,
+    "exact_match": 0.9,
+    "token_f1": 0.9,
+    "retrieval_hit_rate_at_3": 1.0,
+    "avg_seconds": 0.004698204799998962
+  },
+  "rows": [
+    {
+      "question": "Who created Python?",
+      "gold": "Guido van Rossum",
+      "predicted": "Guido van Rossum",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.010004660999982207
+    },
+    {
+      "question": "Where is Mount Everest located?",
+      "gold": "the Himalayas",
+      "predicted": "Nepal",
+      "em": 0.0,
+      "f1": 0.0,
+      "seconds": 0.008259006000002955
+    },
+    {
+      "question": "Where is the Taj Mahal located?",
+      "gold": "Agra",
+      "predicted": "Agra",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.006302507000015112
+    },
+    {
+      "question": "Who invented the World Wide Web?",
+      "gold": "Tim Berners-Lee",
+      "predicted": "Tim Berners-Lee",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.006864758999995502
+    },
+    {
+      "question": "Who patented the telephone?",
+      "gold": "Alexander Graham Bell",
+      "predicted": "Alexander Graham Bell",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.005447874999987334
+    },
+    {
+      "question": "When did India become independent?",
+      "gold": "15 August 1947",
+      "predicted": "15 August 1947",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.004969627999997783
+    },
+    {
+      "question": "When was general relativity published?",
+      "gold": "1915",
+      "predicted": "1915",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 0.005112464999996291
+    },
+    {
+      "question": "What is the capital of Japan?",
+      "gold": "Tokyo",
+      "predicted": "Tokyo",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 1.1730000011311859e-05
+    },
+    {
+      "question": "What is the currency of India?",
+      "gold": "Indian rupee",
+      "predicted": "Indian rupee",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 5.376000018486593e-06
+    },
+    {
+      "question": "What is the capital of Karnataka?",
+      "gold": "Bengaluru",
+      "predicted": "Bengaluru",
+      "em": 1.0,
+      "f1": 1.0,
+      "seconds": 4.040999982635185e-06
+    }
+  ]
+}
