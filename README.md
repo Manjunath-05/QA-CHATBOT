@@ -129,18 +129,16 @@ Prints a per-question EM/F1 table + summary metrics, and writes
   extractor backend in `extractor.py` for open-ended questions the
   KB/IR routes can't answer.
 
-## 6. Evaluation summary (sample run, `rule` backend)
+## 6. Evaluation summary (`rule` backend)
 
 | Metric | Value |
 |---|---|
 | Questions evaluated | 10 |
 | Exact Match (avg) | 0.90 |
-| Token F1 (avg) | 0.99 |
-| Retrieval hit-rate@3 | 1.00 |
+| Token F1 (avg) | 0.90 |
+| Retrieval hit-rate@3 (passage questions) | 1.00 |
 | Avg latency / question | <0.01s |
 
-Full per-question breakdown is written to `data/evaluation_report.json`
-each time `evaluate.py` is run. The one EM miss (pioneers-of-deep-learning
-question) still scores F1 = 0.92 — the extractor answers with only
-2 of 3 named pioneers, a partial-credit case F1 is designed to capture
-that EM (strict string match) penalizes fully.
+This is a small hand-written test set, so the scores only show that the prototype works.
+The one miss: for "Where is Mount Everest located?" the rule extractor returns the first
+place name in the passage (Nepal) instead of the Himalayas.

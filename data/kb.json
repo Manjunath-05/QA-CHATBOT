@@ -1,0 +1,6 @@
+{
+ "india": {"capital": "New Delhi", "currency": "Indian rupee"},
+ "japan": {"capital": "Tokyo", "currency": "Japanese yen"},
+ "france": {"capital": "Paris", "currency": "Euro"},
+ "karnataka": {"capital": "Bengaluru", "language": "Kannada"}
+}
